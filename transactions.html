@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Transactions</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;">Transaction History</h1>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Date</th>
+
+<th>Type</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="history"></tbody>
+
+</table>
+
+<script>
+
+const history=document.getElementById("history");
+
+let transactions=JSON.parse(localStorage.getItem("transactions"))||[];
+
+transactions.forEach(t=>{
+
+history.innerHTML+=`
+
+<tr>
+
+<td>${t.date}</td>
+
+<td>${t.type}</td>
+
+<td>KES ${t.amount}</td>
+
+<td>${t.status}</td>
+
+</tr>
+
+`;
+
+});
+
+</script>
+
+</body>
+
+</html>

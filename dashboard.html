@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>💰 Nyota Funds</h2>
+
+<ul>
+
+<li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+<li><a href="deposit.html">💳 Deposit</a></li>
+
+<li><a href="withdraw.html">💸 Withdraw</a></li>
+
+<li><a href="transactions.html">📄 Transactions</a></li>
+
+<li><a href="profile.html">👤 Profile</a></li>
+
+<li><a href="settings.html">⚙ Settings</a></li>
+
+<li><a href="#" id="logout">🚪 Logout</a></li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<h1 id="welcome"></h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Balance</h3>
+
+<h2 id="balance">KES 0.00</h2>
+
+</div>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>Current Balance</h3>
+        <h2 id="balance">KES 0.00</h2>
+    </div>
+
+    <div class="card">
+        <h3>Total Deposits</h3>
+        <h2 id="totalDeposits">KES 0.00</h2>
+    </div>
+
+    <div class="card">
+        <h3>Total Withdrawals</h3>
+        <h2 id="totalWithdrawals">KES 0.00</h2>
+    </div>
+
+    <div class="card">
+        <h3>Total Transactions</h3>
+        <h2 id="totalTransactions">0</h2>
+    </div>
+
+</div>
+
+<div class="card">
+
+<h3>Total Withdrawals</h3>
+
+<h2>KES 0.00</h2>
+
+</div>
+
+</div>
+
+<h2>Recent Transactions</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Date</th>
+
+<th>Type</th>
+
+<th>Amount</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="transactions">
+
+<tr>
+
+<td colspan="4">
+
+No transactions yet.
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>
